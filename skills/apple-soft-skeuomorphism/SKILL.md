@@ -324,15 +324,15 @@ struct AquaButtonStyle: ButtonStyle {
 
 Positive prompts:
 
-- "把这个上传页做成 BookCrafter 那种拟物风。"
-- "这个 SwiftUI 设置窗口想要老 macOS / iOS 6 那种 Aqua 质感。"
-- "做一个有灰铝背景、凹槽、光泽按钮的本地工具界面。"
+- "Make this upload page feel like BookCrafter's skeuomorphic style."
+- "Give this SwiftUI settings window an old macOS / iOS 6 Aqua feel."
+- "Build a local tool UI with a gray aluminum background, recessed wells, and glossy buttons."
 
 Negative prompts:
 
-- "给这个 macOS App 补菜单栏和快捷键。" Use a macOS HIG skill instead.
-- "做一个毛玻璃 landing page。" Use glassmorphism or frontend design guidance instead.
-- "普通 Tailwind dashboard 美化一下。" Use general frontend design guidance unless Apple skeuomorphism is requested.
+- "Add menu bar items and keyboard shortcuts to this macOS app." Use a macOS HIG skill instead.
+- "Make a glassmorphism landing page." Use glassmorphism or frontend design guidance instead.
+- "Polish this ordinary Tailwind dashboard." Use general frontend design guidance unless Apple skeuomorphism is requested.
 
 ## QA Checklist
 
